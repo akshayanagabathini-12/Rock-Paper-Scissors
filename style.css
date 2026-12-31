@@ -8,7 +8,7 @@
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 3rem;
   word-spacing: 0.5rem;
 }
 
@@ -34,16 +34,23 @@ body {
 }
 
 .choice{
-    height: 10rem;
-    width: 10rem;
+    height: 13rem;
+    width: 13rem;
     border-radius: 50%;
     border: 2px solid transparent;
     overflow: hidden;
     display: inline-block;
     flex-shrink: 0;
 }
-img{
-    height: 10rem;
+.sel-img{
+    height: 13rem;
+    width: 13rem;
+    mix-blend-mode: screen;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.game-img{
+    height: 9rem;
     width: 10rem;
     mix-blend-mode: screen;
     object-fit: cover;
@@ -80,14 +87,23 @@ img{
     justify-content: center;
     gap: 2rem;
 }
-.selection{
+.selection,.your-game{
     border: 1px solid seashell;
     width: 15rem;
     height: 13rem;
     font-size: 1.2rem;
     background-color: #070028;
-    border-color: rgb(252, 252, 252);
-    box-shadow: 0 0 15px rgb(151, 162, 172);
+    border-color: rgb(121, 186, 244);
+    box-shadow: 0 0 15px rgb(60, 145, 218);
+}
+.selection,.com-game{
+    border: 1px solid seashell;
+    width: 15rem;
+    height: 13rem;
+    font-size: 1.2rem;
+    background-color: #070028;
+    border-color: rgb(121, 186, 244);
+    box-shadow: 0 0 15px rgb(60, 145, 218);
 }
 .score{
     margin-top: 2rem;
@@ -108,8 +124,8 @@ img{
     color: aliceblue;
     font-size: 1.5rem;
     background-color: #070028;
-    border-color: rgb(252, 252, 252);
-    box-shadow: 0 0 15px rgb(151, 162, 172);
+     border-color: rgb(121, 186, 244);
+    box-shadow: 0 0 15px rgb(60, 145, 218);
 }
 #reset{
     margin-top: 2rem;
@@ -123,6 +139,7 @@ img{
 }
 
 #reset:hover{
+    cursor: pointer;
     background-color:#bca900;
     color: #02010A;
     border-color: rgb(255, 247, 0);

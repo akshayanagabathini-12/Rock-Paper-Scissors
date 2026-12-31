@@ -14,24 +14,24 @@
   <span class="scissorsh">SCISSORS</span>
 </h1>
     <div class="choices" >
-        <div class="choice rockc" >
-            <img src="Rock.webp" alt="rock">
+        <div class="choice rockc" id="rock" >
+            <img src="Rock.webp" alt="rock" class="sel-img">
         </div>
-        <div class="choice paperc">
-            <img src="paper.webp" alt="paper">
+        <div class="choice paperc" id="paper">
+            <img src="paper.webp" alt="paper" class="sel-img">
         </div>
-        <div class="choice scissorsc">
-            <img src="scissors.webp" alt="scissors">
+        <div class="choice scissorsc" id="scissors">
+            <img src="scissors.webp" alt="scissors" class="sel-img">
         </div>
     </div>
     <div class="game">
-        <div class="your-game selection">
-            <img src="Rock.webp" alt="rock">
-            <p>Your choice:</p>
+        <div class="your-game selection " >
+            <img src="Rock.webp" alt="rock" class="game-img">
+            <p id="umsg-choice">Your choice:</p>
         </div>
-        <div class="com-game selection">
-            <img src="paper.webp" alt="paper">
-            <p>comp's choice:</p>
+        <div class="com-game selection ">
+            <img src="paper.webp" alt="paper" class="game-img">
+            <p id="cmsg-choice">comp's choice:</p>
         </div>
     </div>
     <div class="score">
@@ -49,5 +49,6 @@
             RESET
         </button>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
